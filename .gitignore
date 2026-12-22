@@ -2,3 +2,8 @@
 build/
 *.dmg
 *.app
+*.zip
+.swiftpm/
+.build/
+settings.json
+last-recovery.json
